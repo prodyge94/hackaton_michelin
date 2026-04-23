@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python src/phase1_pois_clean.py)",
+      "Bash(python src/phase1_financial_long.py)",
+      "Bash(python src/phase1_hotel_agg.py)",
+      "Bash(python src/phase1_fork_agg.py)",
+      "Bash(python src/phase1_web_traffic.py)",
+      "Bash(set PYTHONUTF8=1)",
+      "Bash(python -X utf8 src/phase1_hotel_agg.py)",
+      "Bash(python -X utf8 src/phase1_fork_agg.py)",
+      "Bash(python -X utf8 src/phase1_web_traffic.py)",
+      "Bash(python -X utf8 -c ' *)",
+      "Bash(python -X utf8 src/phase2_master_table.py)",
+      "Bash(python -X utf8 src/phase3_eda.py)",
+      "Bash(python -X utf8 src/phase4_model.py)",
+      "Bash(where python *)",
+      "Bash(\"C:/Users/94200/AppData/Local/Programs/Python/Python313/python.exe\" -m pip install xgboost shap -q)"
+    ]
+  }
+}
